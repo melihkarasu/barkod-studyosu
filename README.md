@@ -13,3 +13,7 @@ Code 128, EAN-13, UPC-A, Code 39, Data Matrix ve PDF417 formatlarında tam Türk
 ```bash
 npx serve .
 ```
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak paylaşılmıştır.

@@ -183,15 +183,15 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
     const box = document.getElementById('saved-barcodes-list');
     if (!box) return;
     if (!savedBarcodes.length) {
-      box.innerHTML = '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı barkod yok.</div>';
+      window.vibeSetHTML(box, '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı barkod yok.</div>');
       return;
     }
-    box.innerHTML = savedBarcodes.map((b) =>
+    window.vibeSetHTML(box, savedBarcodes.map((b) =>
       '<div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-mistral-cream-light border border-mistral-hairline text-xs">' +
       '<button type="button" data-vibe-onclick="applySavedBarcode|s:' + b64(escapeHtml(b.type)) + '|s:' + b64(escapeHtml(b.data)) + '|s:' + b64(escapeHtml(b.text || '')) + '" class="text-left font-semibold text-mistral-ink hover:text-mistral-orange truncate flex-1 cursor-pointer">' +
       escapeHtml(b.type.toUpperCase()) + ' · ' + escapeHtml(b.data) + '</button>' +
       '</div>'
-    ).join('');
+    ).join(''));
   }
 
   window.onBarcodeTypeChange = onBarcodeTypeChange;
