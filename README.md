@@ -4,6 +4,7 @@ Code 128, EAN-13, UPC-A, Code 39, Data Matrix ve PDF417 formatlarında tam Türk
 
 - **Canlı Demo (GitHub Pages):** https://melihkarasu.github.io/barkod-studyosu/
 - **Ana Proje (Monorepo):** [melihkarasu/VibeCodedApps](https://github.com/melihkarasu/VibeCodedApps)
+- **API Source:** Orca Scan Barcode API (barcode.orcascan.com) + SVG barkod indirme
 
 ## Mimari & Gizlilik Özellikleri
 - **Sıfır Backend (Zero-Backend):** Tamamen tarayıcı üzerinde çalışır; kullanıcı verileri VibeRuntime üzerinden yalnızca localStorage içinde saklanır.
